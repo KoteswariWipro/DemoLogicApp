@@ -1,0 +1,163 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\KO20701342\\Documents\\VsPractice\\DemoLogicApp\\DemoLogicApps.Test\\DemoLogicApps.Test.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\KO20701342\\Documents\\VsPractice\\DemoLogicApp\\DemoLogicApps.Test\\DemoLogicApps.Test.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\KO20701342\\Documents\\VsPractice\\DemoLogicApp\\DemoLogicApps.Test\\DemoLogicApps.Test.csproj",
+        "projectName": "DemoLogicApps.Test",
+        "projectPath": "C:\\Users\\KO20701342\\Documents\\VsPractice\\DemoLogicApp\\DemoLogicApps.Test\\DemoLogicApps.Test.csproj",
+        "packagesPath": "C:\\Users\\KO20701342\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\KO20701342\\Documents\\VsPractice\\DemoLogicApp\\DemoLogicApps.Test\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\KO20701342\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\KO20701342\\Documents\\VsPractice\\DemoLogicApp\\DemoLogicApps\\DemoLogicApps.csproj": {
+                "projectPath": "C:\\Users\\KO20701342\\Documents\\VsPractice\\DemoLogicApp\\DemoLogicApps\\DemoLogicApps.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Mvc.Testing": {
+              "target": "Package",
+              "version": "[8.0.8, )"
+            },
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[17.8.0, )"
+            },
+            "NUnit": {
+              "target": "Package",
+              "version": "[3.14.0, )"
+            },
+            "NUnit.Analyzers": {
+              "target": "Package",
+              "version": "[3.9.0, )"
+            },
+            "NUnit3TestAdapter": {
+              "target": "Package",
+              "version": "[4.5.0, )"
+            },
+            "coverlet.collector": {
+              "target": "Package",
+              "version": "[6.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.422/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\KO20701342\\Documents\\VsPractice\\DemoLogicApp\\DemoLogicApps\\DemoLogicApps.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\KO20701342\\Documents\\VsPractice\\DemoLogicApp\\DemoLogicApps\\DemoLogicApps.csproj",
+        "projectName": "DemoLogicApps",
+        "projectPath": "C:\\Users\\KO20701342\\Documents\\VsPractice\\DemoLogicApp\\DemoLogicApps\\DemoLogicApps.csproj",
+        "packagesPath": "C:\\Users\\KO20701342\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\KO20701342\\Documents\\VsPractice\\DemoLogicApp\\DemoLogicApps\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\KO20701342\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.6.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.422/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
